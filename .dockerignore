@@ -1,0 +1,7 @@
+.venv/
+.git/
+__pycache__/
+*.hdf5
+notebooks/
+runs/
+checkpoints/*.pth
