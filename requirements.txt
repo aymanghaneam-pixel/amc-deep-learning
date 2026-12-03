@@ -7,3 +7,5 @@ pyyaml
 onnx
 onnxscript
 onnxruntime
+fastapi
+uvicorn

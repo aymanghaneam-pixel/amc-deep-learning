@@ -5,10 +5,12 @@ import numpy as np
 import torch
 from torch.utils.data import DataLoader, Dataset, random_split
 
-# SNR in RadioML 2018.01A takes 26 evenly spaced values from -20 to +30 dB.
-# Their mean is 5 and std is 15; used for z-score normalization of the SNR.
-SNR_MEAN = 5.0
-SNR_STD = 15.0
+import h5py
+import numpy as np
+import torch
+from torch.utils.data import DataLoader, Dataset, random_split
+
+from src.constants import SNR_MEAN, SNR_STD
 
 
 class HDF5Dataset(Dataset):
