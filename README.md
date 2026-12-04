@@ -131,4 +131,4 @@ Dataset: T. O'Shea, T. Roy, T. C. Clancy, "Over-the-Air Deep Learning Based Radi
 
 ## Author
 
-Ayman [LastName] · [LinkedIn URL] · [email]
+Ayman Ghaneam · [LinkedIn](https://www.linkedin.com/in/ayman-ghaneam-153b1a441) · aymanghaneam@gmail.com
